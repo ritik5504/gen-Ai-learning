@@ -8,6 +8,6 @@ const llm = new ChatGroq({
     
 })
 
-const aiMsg = await llm.invoke("Hey ,how are u");
+const aiMsg = await llm.invoke("Give me some MERN stack project ideas with AI");
 
 console.log(aiMsg);
